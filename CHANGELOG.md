@@ -18,6 +18,9 @@ Nav reordered; Fractional Partner becomes Fractional Marketing Support.
 - **Its price now reads "Price Upon Request"** in every place the old monthly
   figure appeared.
 - **Contact lead sentence** gained its second "where".
+- **About, "Who is behind it":** replaced with Rachel's supplied copy, verbatim,
+  under the heading "Built by an operator. Designed to scale." Headshot and
+  role line unchanged.
 
 ## 2026-10-20
 

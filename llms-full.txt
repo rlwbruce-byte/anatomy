@@ -192,17 +192,21 @@ We would rather tell you that in the first call than in the third month.
 
 ## Who is behind it
 
-### Founded by Rachel W Bruce.
+### Built by an operator. Designed to scale.
 
 _Founder and principal_
 
-GTM Anatomy was founded by Rachel W Bruce, who has spent more than fifteen years building and leading marketing organizations in cybersecurity, AI, robotics, FinTech, and technology distribution.
+GTM Anatomy was founded by Rachel W. Bruce, a marketing executive and GTM architect with more than 15 years of experience building, scaling, and transforming marketing organizations across cybersecurity, AI, robotics, FinTech, and enterprise technology.
 
-She has led marketing as a vice president and head of marketing at Continuous, Plus One Robotics, and Moogsoft through its acquisition by Dell, run demand generation at Very Good Security, and led a fourteen-person global team at Trustwave against a budget over $3.5M, delivering $9M in sourced pipeline. She has reported to chief executives and chief revenue officers, sat on a board as a fractional chief marketing officer, and built the go-to-market function from nothing more than once.
+Her career spans emerging startups, venture-backed growth companies, acquisitions, and global enterprises. She has held marketing leadership roles at Continuous, Plus One Robotics, Moogsoft (acquired by Dell), Very Good Security, and Trustwave, as well as serving in fractional CMO and board advisory capacities.
 
-The AI side is not theoretical. At Continuous she built a proprietary AI go-to-market system: nine agents on a company knowledge base, packaged so the team could run it themselves, automating work equivalent to three marketers.
+What distinguishes Rachel's experience is the breadth of her execution. From positioning and commercialization to demand generation, revenue operations, and organizational design, she connects business strategy with the infrastructure required to execute it. She has built marketing functions from the ground up, led global teams of 14, managed multimillion-dollar budgets, and delivered measurable pipeline impact.
 
-The practice is that method, rebuilt for what AI can now do. Frameworks over tools, systems over one-offs, and marketing that ties back to revenue or does not get built. The brand speaks as "we" because the work is a system, not a personality.
+Her approach to AI is an extension of that operational mindset. At Continuous, she architected a proprietary AI-powered GTM system consisting of nine specialized agents operating against a centralized company knowledge base. Designed for team-wide adoption, the system automated workloads equivalent to three marketing roles.
+
+GTM Anatomy is the culmination of that experience: executive-level strategy, hands-on execution, and systems thinking, reimagined for an AI-enabled world.
+
+Our philosophy is simple: frameworks over tools, systems over isolated tactics, and business outcomes over marketing activity. We build the capabilities, infrastructure, and intelligence that enable organizations to execute better, move faster, and scale with greater precision.
 
 ## Not sure where to get started? Let's chat.
 
