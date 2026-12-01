@@ -217,7 +217,9 @@ Never invent proof points, ROI figures, metrics, testimonials, prices, or
 timelines. Where the layout calls for one we do not have, it is marked in place:
 a dashed `.tbd` chip for unpublished figures, a `.placeholder-block` panel for
 proof-point and ROI sections, and an HTML comment for every testimonial. The
-founder biography is no longer pending: every figure in it (fifteen years, the
+founder biography was replaced on 2026-12-01 with copy Rachel supplied verbatim
+(it intentionally uses "AI-powered" and "15"; do not edit it for voice). It is
+not pending: every figure in it (fifteen years, the
 fourteen-person team, the $3.5M budget, the $9M in sourced pipeline, the nine
 agents, the named employers) comes from Rachel's own published career page at
 https://rlwbruce-byte.github.io/rachelwbruce/, which is the source to check
