@@ -1,6 +1,6 @@
 # Offerings — GTM Anatomy
 
-> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and a Fractional Partner. Full page coming soon.
+> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and Fractional Marketing Support. Full page coming soon.
 
 Source: https://gtmanatomy.ai/offerings/
 

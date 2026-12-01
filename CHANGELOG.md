@@ -2,6 +2,23 @@
 
 All notable changes to the site are recorded here, most recent first.
 
+## 2026-12-01
+
+Nav reordered; Fractional Partner becomes Fractional Marketing Support.
+
+- **Nav order is now Offerings, AI Skills, About, Contact** on all eleven pages.
+  Digest will sit between AI Skills and About when its page ships.
+- **Offerings dropdown is grouped:** an "AI GTM Needs" label over Anatomy Scan,
+  Anatomy OS and AI Sprint, then a rule and "Fractional Marketing", the short
+  label used only in the dropdown.
+- **Fractional Partner is renamed Fractional Marketing Support** everywhere
+  else: Home card, footer, the offering page, meta tags, markdown twins,
+  `llms.txt` and `llms-full.txt`. The URL `offerings/fractional-partner.html`
+  is unchanged.
+- **Its price now reads "Price Upon Request"** in every place the old monthly
+  figure appeared.
+- **Contact lead sentence** gained its second "where".
+
 ## 2026-10-20
 
 Anatomy OS goes live; Offerings nav becomes a dropdown.

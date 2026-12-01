@@ -66,11 +66,11 @@ _Investment: Starting at $5,000_
 
 _Timeline: Timeline scoped per project_
 
-### Fractional Partner
+### Fractional Marketing Support
 
 A standing seat in marketing, go-to-market, and/or GTM engineering. We keep the system current, sequence the work, and tell you when and where AI makes sense. Or provide an extra set of hands where your team needs AI-first support.
 
-_Investment: $8,500 per month_
+_Investment: Price Upon Request_
 
 _Timeline: Ongoing_
 

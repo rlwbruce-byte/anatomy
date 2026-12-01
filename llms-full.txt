@@ -72,11 +72,11 @@ _Investment: Starting at $5,000_
 
 _Timeline: Timeline scoped per project_
 
-### Fractional Partner
+### Fractional Marketing Support
 
 A standing seat in marketing, go-to-market, and/or GTM engineering. We keep the system current, sequence the work, and tell you when and where AI makes sense. Or provide an extra set of hands where your team needs AI-first support.
 
-_Investment: $8,500 per month_
+_Investment: Price Upon Request_
 
 _Timeline: Ongoing_
 
@@ -211,7 +211,7 @@ Like all other technologies, AI needs to receive the proper implementation and e
 
 # Offerings — GTM Anatomy
 
-> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and a Fractional Partner. Full page coming soon.
+> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and Fractional Marketing Support. Full page coming soon.
 
 Source: https://gtmanatomy.ai/offerings/
 
@@ -445,9 +445,9 @@ Already want to see the work? The skills library is live and free. Getting Start
 
 ---
 
-# Fractional Partner — GTM Anatomy
+# Fractional Marketing Support — GTM Anatomy
 
-> A standing seat in marketing, go-to-market, and GTM engineering. $8,500 per month. Full page coming soon.
+> A standing seat in marketing, go-to-market, and GTM engineering. Price upon request. Full page coming soon.
 
 Source: https://gtmanatomy.ai/offerings/fractional-partner.html
 
@@ -455,11 +455,11 @@ Source: https://gtmanatomy.ai/offerings/fractional-partner.html
 
 _Offering 04_
 
-# Fractional Partner.
+# Fractional Marketing Support.
 
 A standing seat in marketing, go-to-market, and/or GTM engineering, or an extra set of hands where your team needs AI-first support.
 
-_$8,500 per month_
+_Price Upon Request_
 
 _Ongoing_
 

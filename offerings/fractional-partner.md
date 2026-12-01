@@ -1,6 +1,6 @@
-# Fractional Partner — GTM Anatomy
+# Fractional Marketing Support — GTM Anatomy
 
-> A standing seat in marketing, go-to-market, and GTM engineering. $8,500 per month. Full page coming soon.
+> A standing seat in marketing, go-to-market, and GTM engineering. Price upon request. Full page coming soon.
 
 Source: https://gtmanatomy.ai/offerings/fractional-partner.html
 
@@ -8,11 +8,11 @@ Source: https://gtmanatomy.ai/offerings/fractional-partner.html
 
 _Offering 04_
 
-# Fractional Partner.
+# Fractional Marketing Support.
 
 A standing seat in marketing, go-to-market, and/or GTM engineering, or an extra set of hands where your team needs AI-first support.
 
-_$8,500 per month_
+_Price Upon Request_
 
 _Ongoing_
 

@@ -54,14 +54,13 @@ publishes. Eleven static pages share `assets/styles.css` and `assets/site.js`:
 
 ### Nav
 
-One `.global-nav` bar on all eleven pages: the wordmark on the left, then About,
-Offerings, AI Skills and **Contact** grouped hard right. The Contact button keeps
+One `.global-nav` bar on all eleven pages: the wordmark on the left, then Offerings,
+AI Skills, About and **Contact** grouped hard right (reordered 2026-12-01; Digest joins between AI Skills and About when its page ships). The Contact button keeps
 that plain label: it is wayfinding, and the amber fill already carries the
 emphasis. "Let's chat" is the heading on the contact page, not the nav item. There
 is no Home item: the wordmark is the home link and carries
 `aria-label="GTM Anatomy, home"`. Offerings is a CSS-only dropdown (the same
-`.gn-group` / `.gn-drop` pattern as AI Skills) listing the four offerings and
-nothing else; the label itself still links to the hub.
+`.gn-group` / `.gn-drop` pattern as AI Skills) listing the offerings in two groups: the labelled group AI GTM Needs (Scan, OS, Sprint), then below a rule the single link "Fractional Marketing" (`.gn-drop-rule`), the short label used only here; the label itself still links to the hub.
 
 `.gn-contact` is the only solid amber in the bar, which is why the current page
 reads as a faint amber wash (`.gn-links a.active`) rather than a filled chip.
@@ -142,14 +141,14 @@ and the pricing lines in `llms.txt`. Current figures:
 | Anatomy Scan | $5,000 | Two weeks |
 | Anatomy OS | $25,000 | Three to six weeks |
 | AI Sprint | Starting at $5,000 | Scoped per project |
-| Fractional Partner | $8,500 per month | Ongoing |
+| Fractional Marketing Support | Price Upon Request | Ongoing |
 
 The four offerings are framed as **diagnose, build, operate, and continue to
 execute**. A prospect can start with the Scan or jump straight to an Anatomy OS
 build; the sequence is a recommendation, not a gate. Transfer happens **after
 enablement**, so write "yours at handover, following enablement", never handover
-alone. The Anatomy Scan fee credits into an Anatomy OS build. The Fractional Partner
-covers marketing, go-to-market, and GTM engineering, as one seat or several, and
+alone. The Anatomy Scan fee credits into an Anatomy OS build. Fractional Marketing Support
+(renamed from Fractional Partner on 2026-12-01; the URL `fractional-partner.html` stays) covers marketing, go-to-market, and GTM engineering, as one seat or several, and
 hourly rates are available for project-shaped work. Never describe it as
 go-to-market only: GTM engineering is the seat most teams cannot hire for, and it
 is a deliberate part of the offer. Remember the no-"+"-on-
