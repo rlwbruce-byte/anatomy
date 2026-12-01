@@ -60,7 +60,7 @@ that plain label: it is wayfinding, and the amber fill already carries the
 emphasis. "Let's chat" is the heading on the contact page, not the nav item. There
 is no Home item: the wordmark is the home link and carries
 `aria-label="GTM Anatomy, home"`. Offerings is a CSS-only dropdown (the same
-`.gn-group` / `.gn-drop` pattern as AI Skills) listing the offerings in two groups: the labelled group AI GTM Needs (Scan, OS, Sprint), then below a rule the single link "Fractional Marketing" (`.gn-drop-rule`), the short label used only here; the label itself still links to the hub.
+`.gn-group` / `.gn-drop` pattern as AI Skills) listing Anatomy Scan, Anatomy OS, AI Sprint and "Fractional Marketing" (the short label for Fractional Marketing Support, used only here) as a flat list, no group labels; the label itself still links to the hub.
 
 `.gn-contact` is the only solid amber in the bar, which is why the current page
 reads as a faint amber wash (`.gn-links a.active`) rather than a filled chip.

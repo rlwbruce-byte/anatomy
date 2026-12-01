@@ -8,9 +8,9 @@ Nav reordered; Fractional Partner becomes Fractional Marketing Support.
 
 - **Nav order is now Offerings, AI Skills, About, Contact** on all eleven pages.
   Digest will sit between AI Skills and About when its page ships.
-- **Offerings dropdown is grouped:** an "AI GTM Needs" label over Anatomy Scan,
-  Anatomy OS and AI Sprint, then a rule and "Fractional Marketing", the short
-  label used only in the dropdown.
+- **Offerings dropdown** lists Anatomy Scan, Anatomy OS, AI Sprint and
+  "Fractional Marketing", the short label used only in the dropdown. (A grouped
+  version with an "AI GTM Needs" label shipped briefly and was removed.)
 - **Fractional Partner is renamed Fractional Marketing Support** everywhere
   else: Home card, footer, the offering page, meta tags, markdown twins,
   `llms.txt` and `llms-full.txt`. The URL `offerings/fractional-partner.html`
@@ -21,6 +21,8 @@ Nav reordered; Fractional Partner becomes Fractional Marketing Support.
 - **About, "Who is behind it":** replaced with Rachel's supplied copy, verbatim,
   under the heading "Built by an operator. Designed to scale." Headshot and
   role line unchanged.
+- **About:** a "Connect with Rachel" button under the headshot and role line,
+  linking to her LinkedIn profile.
 
 ## 2026-10-20
 
