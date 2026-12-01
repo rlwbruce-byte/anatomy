@@ -26,6 +26,11 @@ Nav reordered; Fractional Partner becomes Fractional Marketing Support.
   (2026-09-04 through 2026-11-27), each with its own page and markdown twin.
   Digest is in the nav and the footer on every page. Rendered by
   `scripts/publish-digest.py` in `brain`.
+- **Heroes unified.** About and Getting Started now use the same `.page-header`
+  hero as the Offerings pages (About dropped its `.stmt` variant; Getting
+  Started dropped the Home-style `.hero`). Home keeps its own hero.
+- **About:** the role line and the Connect button are centred under the
+  headshot (`.founder-side`).
 - **About:** a "Connect with Rachel" button under the headshot and role line,
   linking to her LinkedIn profile.
 
