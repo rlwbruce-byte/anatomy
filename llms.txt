@@ -31,6 +31,7 @@ is on LinkedIn at https://www.linkedin.com/company/gtm-anatomy-ai/.
 - [Home](https://gtmanatomy.ai/index.md): what GTM Anatomy is, the four offerings, and what the work means by role.
 - [About](https://gtmanatomy.ai/about.md): why the practice exists, how we work, who it is for, and the founder's background.
 - [Contact](https://gtmanatomy.ai/contact.md): book a strategy call or send a note.
+- [Digest](https://gtmanatomy.ai/digest/index.md): the GTM Anatomy Digest, a Friday read for marketing and go-to-market leaders on what moved, what the evidence shows, and what to do about it. Each past issue has its own page under https://gtmanatomy.ai/digest/.
 
 ## Offerings
 

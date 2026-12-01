@@ -21,6 +21,11 @@ Nav reordered; Fractional Partner becomes Fractional Marketing Support.
 - **About, "Who is behind it":** replaced with Rachel's supplied copy, verbatim,
   under the heading "Built by an operator. Designed to scale." Headshot and
   role line unchanged.
+- **Digest is live at `/digest/`.** The latest Friday issue in full, with a
+  sidebar of referenced research and past digests; thirteen issues backfilled
+  (2026-09-04 through 2026-11-27), each with its own page and markdown twin.
+  Digest is in the nav and the footer on every page. Rendered by
+  `scripts/publish-digest.py` in `brain`.
 - **About:** a "Connect with Rachel" button under the headshot and role line,
   linking to her LinkedIn profile.
 

@@ -39,6 +39,20 @@ publishes. Eleven static pages share `assets/styles.css` and `assets/site.js`:
   fallbacks. Home links here rather than embedding a form, so there is a single
   place to change how contact works.
 
+**The Digest**
+
+- `digest/index.html` and `digest/YYYY-MM-DD.html` — the GTM Anatomy Digest, one
+  Friday issue per page, the index showing the latest. **These files are build
+  output: never hand-edit them.** They are rendered by
+  `scripts/publish-digest.py` in the `brain` repo from the public issue files in
+  `brain/anatomy/digest/issues/`, which also rewrites the digest rows in
+  `sitemap.xml`. The script lifts the nav and footer from `index.html`, so after
+  any nav or footer change, re-run it or the digest pages drift. Hero copy lives
+  in constants at the top of that script. Page styles are the `.dg-*` rules at
+  the end of `assets/styles.css`. Digest issues are not concatenated into
+  `llms-full.txt`; each has its own `.md` twin instead. Friday issues publish on
+  Rachel's standing approval (2026-11-30), the one exception to approve-per-change.
+
 **The skills library**
 
 - `getting-started.html` — onboarding and the Claude Setup Guide (this was the
@@ -55,7 +69,7 @@ publishes. Eleven static pages share `assets/styles.css` and `assets/site.js`:
 ### Nav
 
 One `.global-nav` bar on all eleven pages: the wordmark on the left, then Offerings,
-AI Skills, About and **Contact** grouped hard right (reordered 2026-12-01; Digest joins between AI Skills and About when its page ships). The Contact button keeps
+AI Skills, Digest, About and **Contact** grouped hard right (reordered 2026-12-01). The Contact button keeps
 that plain label: it is wayfinding, and the amber fill already carries the
 emphasis. "Let's chat" is the heading on the contact page, not the nav item. There
 is no Home item: the wordmark is the home link and carries
@@ -69,7 +83,7 @@ action. AI Skills is a CSS-only
 dropdown (`.gn-group` / `.gn-drop`) on pointer devices, suppressed under
 `@media (hover:none)`. The three library pages also carry a `.subnav` second row
 that always renders, which is how the grouping works on touch and with
-JavaScript off. Call `setActiveNav('home'|'about'|'offerings'|'skills'|'contact')`
+JavaScript off. Call `setActiveNav('home'|'about'|'offerings'|'skills'|'digest'|'contact')`
 at the bottom of each page; the `.subnav` active state is hardcoded per page.
 
 **Two gutter patterns exist in the stylesheet, and they do not align.** Where the
