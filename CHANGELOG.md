@@ -2,6 +2,20 @@
 
 All notable changes to the site are recorded here, most recent first.
 
+## 2026-12-14
+
+Offerings hub goes live.
+
+- **Offerings hub rebuilt** as a brief page in the Home pattern: a one-line lede,
+  the four offering cards, and a CTA band. Card copy, prices and timelines follow
+  the 2026-10-05 single-page one-pager, with Fractional Marketing Support named
+  and priced ("Price Upon Request") as on the rest of the site.
+- **One-page PDF download** at `/assets/gtm-anatomy-offerings-overview.pdf`,
+  linked from the hub header and CTA band. Replace the file in place when the
+  one-pager is revised so the URL never changes. The current PDF is the
+  2026-10-05 draft and still names the fourth offering "Fractional Partner".
+- Mirrored into `offerings/index.md`, `llms-full.txt` and `llms.txt`.
+
 ## 2026-12-01
 
 Nav reordered; Fractional Partner becomes Fractional Marketing Support.
