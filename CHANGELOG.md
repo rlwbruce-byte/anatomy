@@ -2,18 +2,51 @@
 
 All notable changes to the site are recorded here, most recent first.
 
-## 2026-10-20 (2)
+## 2026-12-14
 
 Offerings hub goes live.
 
 - **Offerings hub rebuilt** as a brief page in the Home pattern: a one-line lede,
   the four offering cards, and a CTA band. Card copy, prices and timelines follow
-  the 2026-10-05 single-page one-pager. Fractional Partner reads "Price upon
-  request", as the one-pager does; Home, `fractional-partner.html` and `llms.txt`
-  still publish $8,500 per month and need to be brought into step.
+  the 2026-10-05 single-page one-pager, with Fractional Marketing Support named
+  and priced ("Price Upon Request") as on the rest of the site.
 - **One-page PDF download** at `/assets/gtm-anatomy-offerings-overview.pdf`,
   linked from the hub header and CTA band. Replace the file in place when the
-  one-pager is revised so the URL never changes.
+  one-pager is revised so the URL never changes. The current PDF is the
+  2026-10-05 draft and still names the fourth offering "Fractional Partner".
+- Mirrored into `offerings/index.md`, `llms-full.txt` and `llms.txt`.
+
+## 2026-12-01
+
+Nav reordered; Fractional Partner becomes Fractional Marketing Support.
+
+- **Nav order is now Offerings, AI Skills, About, Contact** on all eleven pages.
+  Digest will sit between AI Skills and About when its page ships.
+- **Offerings dropdown** lists Anatomy Scan, Anatomy OS, AI Sprint and
+  "Fractional Marketing", the short label used only in the dropdown. (A grouped
+  version with an "AI GTM Needs" label shipped briefly and was removed.)
+- **Fractional Partner is renamed Fractional Marketing Support** everywhere
+  else: Home card, footer, the offering page, meta tags, markdown twins,
+  `llms.txt` and `llms-full.txt`. The URL `offerings/fractional-partner.html`
+  is unchanged.
+- **Its price now reads "Price Upon Request"** in every place the old monthly
+  figure appeared.
+- **Contact lead sentence** gained its second "where".
+- **About, "Who is behind it":** replaced with Rachel's supplied copy, verbatim,
+  under the heading "Built by an operator. Designed to scale." Headshot and
+  role line unchanged.
+- **Digest is live at `/digest/`.** The latest Friday issue in full, with a
+  sidebar of referenced research and past digests; thirteen issues backfilled
+  (2026-09-04 through 2026-11-27), each with its own page and markdown twin.
+  Digest is in the nav and the footer on every page. Rendered by
+  `scripts/publish-digest.py` in `brain`.
+- **Heroes unified.** About and Getting Started now use the same `.page-header`
+  hero as the Offerings pages (About dropped its `.stmt` variant; Getting
+  Started dropped the Home-style `.hero`). Home keeps its own hero.
+- **About:** the role line and the Connect button are centred under the
+  headshot (`.founder-side`).
+- **About:** a "Connect with Rachel" button under the headshot and role line,
+  linking to her LinkedIn profile.
 
 ## 2026-10-20
 

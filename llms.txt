@@ -9,7 +9,7 @@ Category: AI infrastructure for go-to-market teams.
 Tagline: Your brand. Your context. Your AI.
 Pricing is published: Anatomy Scan $5,000, typically delivered within two weeks.
 Anatomy OS $25,000, typically within three to six weeks. AI Sprint from $5,000,
-timeline scoped per project. Fractional Partner $8,500 per month, covering
+timeline scoped per project. Fractional Marketing Support is price upon request, covering
 marketing, go-to-market, and GTM engineering. The Anatomy Scan fee credits into an Anatomy OS build.
 Ideal customer: B2B technology start-ups and scale-ups, Series A through Series C,
 with go-to-market teams of 1 to 100 expected to produce like a much larger one.
@@ -22,7 +22,7 @@ Dell), Very Good Security, and Trustwave.
 ## Status
 
 The Offerings hub and the Anatomy OS page are live. Anatomy Scan, AI Sprint and
-Fractional Partner are Coming Soon splash pages today. Home, About, Contact and the skills library are complete. Pricing is published on the
+Fractional Marketing Support are Coming Soon splash pages today. Home, About, Contact and the skills library are complete. Pricing is published on the
 home page. Booking is live at https://calendly.com/rachel-gtmanatomy/30min and the company
 is on LinkedIn at https://www.linkedin.com/company/gtm-anatomy-ai/.
 
@@ -31,6 +31,7 @@ is on LinkedIn at https://www.linkedin.com/company/gtm-anatomy-ai/.
 - [Home](https://gtmanatomy.ai/index.md): what GTM Anatomy is, the four offerings, and what the work means by role.
 - [About](https://gtmanatomy.ai/about.md): why the practice exists, how we work, who it is for, and the founder's background.
 - [Contact](https://gtmanatomy.ai/contact.md): book a strategy call or send a note.
+- [Digest](https://gtmanatomy.ai/digest/index.md): the GTM Anatomy Digest, a Friday read for marketing and go-to-market leaders on what moved, what the evidence shows, and what to do about it. Each past issue has its own page under https://gtmanatomy.ai/digest/.
 
 ## Offerings
 
@@ -38,7 +39,7 @@ is on LinkedIn at https://www.linkedin.com/company/gtm-anatomy-ai/.
 - [Anatomy Scan](https://gtmanatomy.ai/offerings/anatomy-scan.md): a two-week diagnostic of your go-to-market foundations and AI readiness, ending in a 90-day roadmap. $5,000, typically delivered within two weeks.
 - [Anatomy OS](https://gtmanatomy.ai/offerings/anatomy-os.md): the full build of an AI-native go-to-market operating system for your team: a 40-question intake, a two-week alignment sprint, training, and handover. $25,000, three to six weeks.
 - [AI Sprint](https://gtmanatomy.ai/offerings/ai-sprint.md): scoped project work against your roadmap. Starting at $5,000, timeline scoped per project.
-- [Fractional Partner](https://gtmanatomy.ai/offerings/fractional-partner.md): a standing seat in marketing, go-to-market, or GTM engineering, or across all three. $8,500 per month, with hourly rates for project work.
+- [Fractional Marketing Support](https://gtmanatomy.ai/offerings/fractional-partner.md): a standing seat in marketing, go-to-market, or GTM engineering, or across all three. Price upon request, with hourly rates for project work.
 
 ## Claude skills library
 

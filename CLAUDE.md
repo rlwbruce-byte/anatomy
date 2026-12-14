@@ -39,6 +39,20 @@ publishes. Eleven static pages share `assets/styles.css` and `assets/site.js`:
   fallbacks. Home links here rather than embedding a form, so there is a single
   place to change how contact works.
 
+**The Digest**
+
+- `digest/index.html` and `digest/YYYY-MM-DD.html` — the GTM Anatomy Digest, one
+  Friday issue per page, the index showing the latest. **These files are build
+  output: never hand-edit them.** They are rendered by
+  `scripts/publish-digest.py` in the `brain` repo from the public issue files in
+  `brain/anatomy/digest/issues/`, which also rewrites the digest rows in
+  `sitemap.xml`. The script lifts the nav and footer from `index.html`, so after
+  any nav or footer change, re-run it or the digest pages drift. Hero copy lives
+  in constants at the top of that script. Page styles are the `.dg-*` rules at
+  the end of `assets/styles.css`. Digest issues are not concatenated into
+  `llms-full.txt`; each has its own `.md` twin instead. Friday issues publish on
+  Rachel's standing approval (2026-11-30), the one exception to approve-per-change.
+
 **The skills library**
 
 - `getting-started.html` — onboarding and the Claude Setup Guide (this was the
@@ -54,14 +68,13 @@ publishes. Eleven static pages share `assets/styles.css` and `assets/site.js`:
 
 ### Nav
 
-One `.global-nav` bar on all eleven pages: the wordmark on the left, then About,
-Offerings, AI Skills and **Contact** grouped hard right. The Contact button keeps
+One `.global-nav` bar on all eleven pages: the wordmark on the left, then Offerings,
+AI Skills, Digest, About and **Contact** grouped hard right (reordered 2026-12-01). The Contact button keeps
 that plain label: it is wayfinding, and the amber fill already carries the
 emphasis. "Let's chat" is the heading on the contact page, not the nav item. There
 is no Home item: the wordmark is the home link and carries
 `aria-label="GTM Anatomy, home"`. Offerings is a CSS-only dropdown (the same
-`.gn-group` / `.gn-drop` pattern as AI Skills) listing the four offerings and
-nothing else; the label itself still links to the hub.
+`.gn-group` / `.gn-drop` pattern as AI Skills) listing Anatomy Scan, Anatomy OS, AI Sprint and "Fractional Marketing" (the short label for Fractional Marketing Support, used only here) as a flat list, no group labels; the label itself still links to the hub.
 
 `.gn-contact` is the only solid amber in the bar, which is why the current page
 reads as a faint amber wash (`.gn-links a.active`) rather than a filled chip.
@@ -70,7 +83,7 @@ action. AI Skills is a CSS-only
 dropdown (`.gn-group` / `.gn-drop`) on pointer devices, suppressed under
 `@media (hover:none)`. The three library pages also carry a `.subnav` second row
 that always renders, which is how the grouping works on touch and with
-JavaScript off. Call `setActiveNav('home'|'about'|'offerings'|'skills'|'contact')`
+JavaScript off. Call `setActiveNav('home'|'about'|'offerings'|'skills'|'digest'|'contact')`
 at the bottom of each page; the `.subnav` active state is hardcoded per page.
 
 **Two gutter patterns exist in the stylesheet, and they do not align.** Where the
@@ -142,14 +155,14 @@ and the pricing lines in `llms.txt`. Current figures:
 | Anatomy Scan | $5,000 | Two weeks |
 | Anatomy OS | $25,000 | Three to six weeks |
 | AI Sprint | Starting at $5,000 | Scoped per project |
-| Fractional Partner | $8,500 per month | Ongoing |
+| Fractional Marketing Support | Price Upon Request | Ongoing |
 
 The four offerings are framed as **diagnose, build, operate, and continue to
 execute**. A prospect can start with the Scan or jump straight to an Anatomy OS
 build; the sequence is a recommendation, not a gate. Transfer happens **after
 enablement**, so write "yours at handover, following enablement", never handover
-alone. The Anatomy Scan fee credits into an Anatomy OS build. The Fractional Partner
-covers marketing, go-to-market, and GTM engineering, as one seat or several, and
+alone. The Anatomy Scan fee credits into an Anatomy OS build. Fractional Marketing Support
+(renamed from Fractional Partner on 2026-12-01; the URL `fractional-partner.html` stays) covers marketing, go-to-market, and GTM engineering, as one seat or several, and
 hourly rates are available for project-shaped work. Never describe it as
 go-to-market only: GTM engineering is the seat most teams cannot hire for, and it
 is a deliberate part of the offer. Remember the no-"+"-on-
@@ -195,9 +208,11 @@ ever wanted instead.
 
 ### Coming Soon splash pages
 
-`offerings/index.html` and the four offering pages are
-currently **Coming Soon splash pages** (`about.html` and `contact.html` are live
-again): `.page-header` with a `.soon-badge`, then
+Three offering pages (`anatomy-scan.html`, `ai-sprint.html`,
+`fractional-partner.html`) are currently **Coming Soon splash pages**.
+`about.html`, `contact.html`, `anatomy-os.html` (live 2026-10-20) and the
+Offerings hub `offerings/index.html` (live 2026-12-14, with the one-page PDF at
+`assets/gtm-anatomy-offerings-overview.pdf`) are live. A splash is a `.page-header` with a `.soon-badge`, then
 a `.soon-card` carrying one call to action. Generated by
 `build_soon.py` in the session scratchpad; the markup is plain enough to hand-edit.
 
@@ -218,7 +233,9 @@ Never invent proof points, ROI figures, metrics, testimonials, prices, or
 timelines. Where the layout calls for one we do not have, it is marked in place:
 a dashed `.tbd` chip for unpublished figures, a `.placeholder-block` panel for
 proof-point and ROI sections, and an HTML comment for every testimonial. The
-founder biography is no longer pending: every figure in it (fifteen years, the
+founder biography was replaced on 2026-12-01 with copy Rachel supplied verbatim
+(it intentionally uses "AI-powered" and "15"; do not edit it for voice). It is
+not pending: every figure in it (fifteen years, the
 fourteen-person team, the $3.5M budget, the $9M in sourced pipeline, the nine
 agents, the named employers) comes from Rachel's own published career page at
 https://rlwbruce-byte.github.io/rachelwbruce/, which is the source to check

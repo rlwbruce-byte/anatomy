@@ -1,6 +1,6 @@
 # Offerings — GTM Anatomy
 
-> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and a Fractional Partner. Start anywhere, and download the one-page overview.
+> Four ways to work with GTM Anatomy: the Anatomy Scan, Anatomy OS, an AI Sprint, and Fractional Marketing Support. Start anywhere, and download the one-page overview.
 
 Source: https://gtmanatomy.ai/offerings/
 
@@ -52,17 +52,17 @@ _Scoped per project_
 
 [See the AI Sprint →](https://gtmanatomy.ai/offerings/ai-sprint.html)
 
-### Fractional Partner
+### Fractional Marketing Support
 
 _Offering 04_
 
 A standing seat in marketing, go-to-market, and GTM engineering. We keep the system current, sequence the work, and support your priorities with an AI-first set of hands.
 
-_Price upon request_
+_Price Upon Request_
 
 _Ongoing, month to month_
 
-[See the Fractional Partner →](https://gtmanatomy.ai/offerings/fractional-partner.html)
+[See Fractional Marketing Support →](https://gtmanatomy.ai/offerings/fractional-partner.html)
 
 ## Not sure where to start
 
