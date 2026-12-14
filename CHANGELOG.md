@@ -2,6 +2,13 @@
 
 All notable changes to the site are recorded here, most recent first.
 
+## 2026-12-14 (2)
+
+- **Offerings one-pager PDF updated.** The fourth offering now reads Fractional
+  Marketing Support, as on the rest of the site. Same URL,
+  `/assets/gtm-anatomy-offerings-overview.pdf`. The sheet still carries its
+  "Draft · single page · 2026-10-05" stamp.
+
 ## 2026-12-14
 
 Offerings hub goes live.
